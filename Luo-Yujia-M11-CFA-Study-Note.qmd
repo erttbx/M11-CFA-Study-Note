@@ -433,7 +433,7 @@ The eight-item single-factor model fits poorly. For the common seven-item datase
 ## Project links
 
 - [GitHub Repository](https://github.com/erttbx/M11-CFA-Study-Note)
-- GitHub Pages Website: awaiting publication approval.
+- [GitHub Pages Website](https://erttbx.github.io/M11-CFA-Study-Note/)
 
 ## Reproducing the analysis
 
